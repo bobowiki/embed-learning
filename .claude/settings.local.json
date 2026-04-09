@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:www.arduino-tutorials.net)",
+      "WebFetch(domain:learn.sparkfun.com)",
+      "WebFetch(domain:docs.arduino.cc)",
+      "WebFetch(domain:www.electronicshub.org)",
+      "WebFetch(domain:www.build-electronic-circuits.com)",
+      "WebFetch(domain:randomnerdtutorials.com)",
+      "WebFetch(domain:cdn.sparkfun.com)",
+      "WebFetch(domain:cdn-learn.adafruit.com)",
+      "WebFetch(domain:deepbluembedded.com)",
+      "WebFetch(domain:www.circuito.io)",
+      "WebFetch(domain:upload.wikimedia.org)"
+    ]
+  }
+}
